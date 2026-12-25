@@ -8,6 +8,7 @@
 
 # Local upstream checkout used to maintain the patches (not part of the port)
 /oh-my-pi/
+/oh-my-pi.tar.gz
 
 # Editors / OS
 *.swp
