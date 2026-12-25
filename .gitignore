@@ -6,6 +6,9 @@
 /distfiles/
 /tools/
 
+# Local upstream checkout used to maintain the patches (not part of the port)
+/oh-my-pi/
+
 # Editors / OS
 *.swp
 .DS_Store

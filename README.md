@@ -125,6 +125,7 @@ files/         patches, kept in FreeBSD port style
 work/          source tree, cargo target, step stamps (gitignored)
 distfiles/     bun install cache, shared across builds (gitignored)
 stage/         output binary (gitignored)
+oh-my-pi/      local upstream checkout used to maintain the patches (gitignored)
 ```
 
 Useful environment overrides for `build.sh`: `WORK=`, `STAGE=`, `CACHE=`
