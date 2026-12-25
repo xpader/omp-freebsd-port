@@ -1,0 +1,11 @@
+# Build trees, caches and outputs (all reproducible via build.sh)
+/work/
+/work*/
+/stage/
+/stage*/
+/distfiles/
+/tools/
+
+# Editors / OS
+*.swp
+.DS_Store
